@@ -1,6 +1,3 @@
-import { readFileSync } from "fs";
-import { join } from "path";
-
 const DEFAULT_CONFIG = {
   thresholds: { A: 90, B: 75, C: 60 },
   qrUrl: null,
