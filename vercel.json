@@ -4,6 +4,7 @@
   "outputDirectory": "dist/client",
   "installCommand": "npm install",
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/[...slug].js" }
+    { "source": "/api/(.*)", "destination": "/api/[...slug].js" },
+    { "source": "/((?!assets/).*)", "destination": "/index.html" }
   ]
 }
