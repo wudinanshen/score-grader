@@ -3,11 +3,6 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
   "installCommand": "npm install",
-  "functions": {
-    "api/[...slug].js": {
-      "includeFiles": []
-    }
-  },
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/[...slug].js" }
   ]
